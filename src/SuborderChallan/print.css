@@ -1,0 +1,17 @@
+@media print {
+    /* Adjust the button height for printing */
+    .print-button {
+      height: 40px; /* Adjust the height as needed */
+    }
+  }
+  @media print {
+    @page {
+      margin-top: 20px;
+  }
+    .print-content {
+      margin-top: 0;
+      page-break-inside: avoid;
+      page-break-after: always; /* Force page break after each print-content element */
+      /* Add any other custom styles for printing */
+    }
+  }

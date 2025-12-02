@@ -1,0 +1,26 @@
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  
+  }
+  
+  .search-container {
+    position: relative;
+    width: 100%;
+  }
+  
+  input[type="text"] {
+    padding-left: 30px; /* set padding to accommodate search icon */
+    border: none;
+    outline: none;
+    width: 100%;
+  }
+  
+  .search-icon {
+    position: absolute;
+    top: 12px;
+    left: 8px;
+    color: #ccc;
+  }

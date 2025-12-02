@@ -1,0 +1,18 @@
+.line::before {
+    width: 1px;
+    background-color: rgb(184,187,190);
+    left: 23.5px;
+    height: calc(100% - 50px); 
+}
+  
+.line {
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+
+}
+  
+.container {
+    margin: 0px;
+}
+
